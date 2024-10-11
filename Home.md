@@ -2,6 +2,9 @@
 
 ***
 <p align="center">
+<i>Ghost in the Shell</i> is an opinionated bot macro written in Lua for <i>Everquest</i> using <i>Macroquest.
+</p>
+<p align="center">
 <a href="https://discord.gg/xnj37T5zfS">Firiona Vie Project Discord</a>
 </p>
 <p align="center">
